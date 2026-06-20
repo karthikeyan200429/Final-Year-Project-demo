@@ -1,0 +1,15 @@
+# Secrets
+js/config.js
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+.vercel
+.env*.local

@@ -1,0 +1,12 @@
+# Environment Variables
+.env
+
+# Dependencies
+node_modules/
+
+# Forces inclusion even if in .gitignore
+!js/config.js
+
+# OS specific
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+Marathi (mar):
+हा प्रकल्प अतिशय उत्तम आहे.
+(This project is very good.)
+
+Odia (ori):
+ଏହି ପ୍ରକଳ୍ପଟି ଅତି ଭଲ ।
+(This project is very good.)
+
+Sanskrit (san):
+अयम् प्रकल्पः अतीव उत्तमः अस्ति।
+(This project is very good.)
+
+Tamil (tam):
+இது ஒரு தெளிவான தமிழ் உரை.
+(This is a clear Tamil text.)
+
+English (eng):
+This is a clear English text for OCR testing.

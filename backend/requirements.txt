@@ -1,0 +1,13 @@
+Flask==3.0.2
+flask-cors
+PyJWT==2.8.1
+mysql-connector-python==8.2.0
+pytesseract==0.3.10
+opencv-python==4.8.0.76
+reportlab==4.0.8
+Pillow==11.0.0
+numpy==1.26.2
+werkzeug==3.0.1
+pymupdf==1.25.3
+python-dotenv
+gunicorn==21.2.0

@@ -1,0 +1,23 @@
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+.env/
+
+# Dependencies
+node_modules/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Secrets (Explicitly ignoring root config if it exists, though frontend handles it)
+frontend/js/config.js
+.vercel
+.env*.local
